@@ -118,9 +118,9 @@ El paquete del personaje trae su propio controlador en tercera persona, con resp
 |---|---|---|
 | [`PlayerInput.cs`](Scripts/PlayerInput.cs) | Traduce la entrada en `MovementInput`, `AttackInput` y `JumpInput` | **Sí**: lee sensores en vez de teclado y ratón |
 | [`Aiming.cs`](Scripts/Aiming.cs) | Gira al personaje | **Sí**: mira al norte en vez de hacia la cámara |
-| `Movement.cs` | Mueve con `CharacterController` (gravedad, salto) y actualiza `InputX`, `InputY` e `IsInAir` en el Animator | No |
-| `Combat.cs` | Lanza el trigger `Attack` y frena el movimiento durante el ataque | No |
-| `AimingController.cs` | Controlador de apuntado de la escena demo | Quitado del personaje (daba `NullReferenceException`) |
+| [`Movement.cs`](Scripts/Movement.cs) | Mueve con `CharacterController` (gravedad, salto) y actualiza `InputX`, `InputY` e `IsInAir` en el Animator | No |
+| [`Combat.cs`](Scripts/Combat.cs) | Lanza el trigger `Attack` y frena el movimiento durante el ataque | No |
+| [`AimingController.cs`](Scripts/AimingController.cs) | Controlador de apuntado de la escena demo | Quitado del personaje (daba `NullReferenceException`) |
 
 `Movement` y `Combat` solo leen las propiedades públicas de `PlayerInput`. Por eso basta con cambiar **de dónde salen las entradas** (los sensores en vez del teclado) y **hacia dónde gira el personaje** (el norte en vez de la cámara). El resto del controlador y el Animator del paquete se reutilizan sin tocarlos.
 
