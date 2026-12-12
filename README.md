@@ -7,7 +7,7 @@
 
 Aplicación Android hecha en Unity que muestra en pantalla, en tiempo real, los valores de todos los sensores que tiene el móvil, además del GPS y la brújula.
 
-Script: [`SensorDisplay.cs`](Assets/Scripts/SensorDisplay.cs)
+Script: [`SensorDisplay.cs`](Scripts/SensorManager.cs)
 
 ## Cómo funciona
 
@@ -116,8 +116,8 @@ El paquete del personaje trae su propio controlador en tercera persona, con resp
 
 | Script | Función | ¿Modificado? |
 |---|---|---|
-| [`PlayerInput.cs`](Assets/RFA/Common/Scripts/PlayerInput.cs) | Traduce la entrada en `MovementInput`, `AttackInput` y `JumpInput` | **Sí**: lee sensores en vez de teclado y ratón |
-| [`Aiming.cs`](Assets/RFA/Common/Scripts/Aiming.cs) | Gira al personaje | **Sí**: mira al norte en vez de hacia la cámara |
+| [`PlayerInput.cs`](Scripts/PlayerInput.cs) | Traduce la entrada en `MovementInput`, `AttackInput` y `JumpInput` | **Sí**: lee sensores en vez de teclado y ratón |
+| [`Aiming.cs`](Scripts/Aiming.cs) | Gira al personaje | **Sí**: mira al norte en vez de hacia la cámara |
 | `Movement.cs` | Mueve con `CharacterController` (gravedad, salto) y actualiza `InputX`, `InputY` e `IsInAir` en el Animator | No |
 | `Combat.cs` | Lanza el trigger `Attack` y frena el movimiento durante el ataque | No |
 | `AimingController.cs` | Controlador de apuntado de la escena demo | Quitado del personaje (daba `NullReferenceException`) |
